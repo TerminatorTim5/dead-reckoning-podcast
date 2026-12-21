@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"
-     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-     xmlns:atom="http://www.w3.org/2005/Atom"
-     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Dead Reckoning</title>
     <link>https://terminatortim5.github.io/dead-reckoning-podcast/</link>
-    <atom:link href="https://terminatortim5.github.io/dead-reckoning-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://terminatortim5.github.io/dead-reckoning-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-us</language>
     <description>Deep research dispatches, technical briefs, and field notes from uncharted ground.</description>
     <itunes:author>Tim Smith</itunes:author>
@@ -14,20 +11,30 @@
       <itunes:name>Tim Smith</itunes:name>
       <itunes:email>terminatortim5@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://terminatortim5.github.io/dead-reckoning-podcast/cover.jpg"/>
+    <itunes:image href="https://terminatortim5.github.io/dead-reckoning-podcast/cover.jpg" />
     <image>
       <url>https://terminatortim5.github.io/dead-reckoning-podcast/cover.jpg</url>
       <title>Dead Reckoning</title>
       <link>https://terminatortim5.github.io/dead-reckoning-podcast/</link>
     </image>
-    <itunes:category text="Society &amp; Culture"/>
+    <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 20 Dec 2026 22:49:23 -0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:20:53 -0900</lastBuildDate>
+    <item>
+      <title>Episode 1: Soviet Shelved Tech (1940–1990)</title>
+      <description>Twelve Soviet engineering concepts from 1940 to 1990, from ekranoplans and staged-combustion rocket engines to Arctic mobile nuclear plants and passive sensors, ranked by how well modern AI, digital control, and advanced manufacturing could revive them. Each is checked against sources, with the original bottleneck and who is building it again today.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/001-episode-1-soviet-shelved-tech-1940-1990.mp3" length="15230057" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-001-episode-1-soviet-shelved-tech-1940-1990</guid>
+      <pubDate>Mon, 21 Dec 2026 08:20:53 -0900</pubDate>
+      <itunes:duration>15:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 0: Dead Reckoning — Show Trailer</title>
       <description>Welcome to Dead Reckoning — deep research dispatches, technical briefs, and field notes from uncharted ground. New episodes publish automatically from Tim Smith's research queue.</description>
-      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/000-trailer.mp3" length="81216" type="audio/mpeg"/>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/000-trailer.mp3" length="81216" type="audio/mpeg" />
       <guid isPermaLink="false">dead-reckoning-000-trailer</guid>
       <pubDate>Sun, 20 Dec 2026 22:49:23 -0900</pubDate>
       <itunes:duration>00:14</itunes:duration>
