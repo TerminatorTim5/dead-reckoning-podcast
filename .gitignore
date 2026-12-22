@@ -1,0 +1,4 @@
+tts-env/
+tts-models/
+__pycache__/
+*.wav

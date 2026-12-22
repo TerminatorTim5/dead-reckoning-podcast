@@ -20,7 +20,17 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 22 Dec 2026 09:03:59 -0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:43:54 -0900</lastBuildDate>
+    <item>
+      <title>Episode 5: The 10-Year RSI Outlook (2027–2036)</title>
+      <description>Assuming Recursive Self-Improvement arrives between 2027 and 2030, this episode stress-tests three concrete 10-year scenarios—Centralized Takeoff, Distributed Abundance, and Physical-World Bottlenecked—against 6T sovereign debt and grid/transformer constraints. Includes second-pass counterarguments, Alaska Railbelt energy realities, and a concrete 5-year positioning playbook for Tim.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/005-episode-5-the-10-year-rsi-outlook-2027-2036.mp3" length="25052098" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-005-episode-5-the-10-year-rsi-outlook-2027-2036</guid>
+      <pubDate>Tue, 22 Dec 2026 12:43:54 -0900</pubDate>
+      <itunes:duration>26:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 4: Quick-Stop Onsen — Design Review Brief</title>
       <description>A 20-minute drive-home brief on Project 02, Quick-Stop Onsen. No Rev 6 Onsen design document exists yet, so this brief works from the project document, Business's December 20 Alaska regulatory kill-gate check, and Tim's weekly-review note 'Higher CapEx or partner'. It covers the guest experience and commute problem, why the full onsen and the sauna-plus-cold-plunge concepts fail the $100k cap, the surviving dry sauna, cold drench shower and coffee kiosk pivot, the capital ranges on file and the missing revenue model, a second-pass pressure test on winter operations and assumptions, and five decisions for the February 1 go/no-go.</description>
