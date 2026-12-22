@@ -20,7 +20,17 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 22 Dec 2026 12:43:54 -0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:01:51 -0900</lastBuildDate>
+    <item>
+      <title>Episode 6: Buy Then Build &amp; AI Acquisition Arbitrage</title>
+      <description>A deep dive into Walker Deibel's Buy Then Build acquisition framework, verified December 2026 SBA 7(a) SOP 50 10 8.1 deal math, post-close failure modes, and how deploying an 8-agent AI back office creates durable EBITDA expansion and multiple arbitrage in physically anchored small businesses.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/006-episode-6-buy-then-build-ai-acquisition-arbitrage.mp3" length="26310155" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-006-episode-6-buy-then-build-ai-acquisition-arbitrage</guid>
+      <pubDate>Tue, 22 Dec 2026 13:01:51 -0900</pubDate>
+      <itunes:duration>27:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 5: The 10-Year RSI Outlook (2027–2036)</title>
       <description>Assuming Recursive Self-Improvement arrives between 2027 and 2030, this episode stress-tests three concrete 10-year scenarios—Centralized Takeoff, Distributed Abundance, and Physical-World Bottlenecked—against 6T sovereign debt and grid/transformer constraints. Includes second-pass counterarguments, Alaska Railbelt energy realities, and a concrete 5-year positioning playbook for Tim.</description>
