@@ -20,7 +20,17 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 21 Dec 2026 08:33:25 -0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:08:19 -0900</lastBuildDate>
+    <item>
+      <title>Episode 3: German Wartime Tech (1920–1945)</title>
+      <description>Twelve German engineering concepts from 1920 to 1945 verified in Allied CIOS, BIOS, FIAT, and Paperclip archives—from ceramic turbine blades and wire-guided missiles to tailless flying wings and synthetic e-fuels—ranked by modern revival potential, with postwar myths stripped out. Includes primary Völkenrode test data, original wartime bottlenecks, and the real 2026 engineering barriers facing modern builders.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/003-episode-3-german-wartime-tech-1920-1945.mp3" length="18384813" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-003-episode-3-german-wartime-tech-1920-1945</guid>
+      <pubDate>Mon, 21 Dec 2026 18:08:19 -0900</pubDate>
+      <itunes:duration>19:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 2: US Shelved Tech (1940–1990)</title>
       <description>Twelve shelved NASA, DARPA and DoD concepts from 1940 to 1990, from the molten salt reactor to the Autonomous Land Vehicle, ranked by whether modern AI, digital control, additive manufacturing and materials can revive them. Every designation, spec and source was checked against published records.</description>
