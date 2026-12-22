@@ -20,7 +20,17 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 21 Dec 2026 18:08:19 -0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:03:59 -0900</lastBuildDate>
+    <item>
+      <title>Episode 4: Quick-Stop Onsen — Design Review Brief</title>
+      <description>A 20-minute drive-home brief on Project 02, Quick-Stop Onsen. No Rev 6 Onsen design document exists yet, so this brief works from the project document, Business's December 20 Alaska regulatory kill-gate check, and Tim's weekly-review note 'Higher CapEx or partner'. It covers the guest experience and commute problem, why the full onsen and the sauna-plus-cold-plunge concepts fail the $100k cap, the surviving dry sauna, cold drench shower and coffee kiosk pivot, the capital ranges on file and the missing revenue model, a second-pass pressure test on winter operations and assumptions, and five decisions for the February 1 go/no-go.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/004-episode-4-quick-stop-onsen-design-review-brief.mp3" length="18813326" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-004-episode-4-quick-stop-onsen-design-review-brief</guid>
+      <pubDate>Tue, 22 Dec 2026 09:03:59 -0900</pubDate>
+      <itunes:duration>19:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 3: German Wartime Tech (1920–1945)</title>
       <description>Twelve German engineering concepts from 1920 to 1945 verified in Allied CIOS, BIOS, FIAT, and Paperclip archives—from ceramic turbine blades and wire-guided missiles to tailless flying wings and synthetic e-fuels—ranked by modern revival potential, with postwar myths stripped out. Includes primary Völkenrode test data, original wartime bottlenecks, and the real 2026 engineering barriers facing modern builders.</description>
