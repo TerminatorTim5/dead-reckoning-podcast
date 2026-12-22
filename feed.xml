@@ -20,7 +20,17 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 22 Dec 2026 13:01:51 -0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:18:05 -0900</lastBuildDate>
+    <item>
+      <title>Episode 7: Turning $10K into $100K — AI-Native Businesses</title>
+      <description>Why thin AI-wrapper SaaS dies in a 65% ninety-day churn graveyard, and how a one-person Service-as-Software LLC can turn $10,000 into $100,000 net profit in 12 months inside overlooked back offices. Ranks 8 unsexy real-economy niches—led by Industrial &amp; MRO Distributor RFQ-to-Quote Ops—complete with a dollar-for-dollar $10K budget, 90-day playbook, and second-pass stress tests.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/007-episode-7-turning-10k-into-100k-ai-native-businesses.mp3" length="31619073" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-007-episode-7-turning-10k-into-100k-ai-native-businesses</guid>
+      <pubDate>Tue, 22 Dec 2026 13:18:05 -0900</pubDate>
+      <itunes:duration>32:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 6: Buy Then Build &amp; AI Acquisition Arbitrage</title>
       <description>A deep dive into Walker Deibel's Buy Then Build acquisition framework, verified December 2026 SBA 7(a) SOP 50 10 8.1 deal math, post-close failure modes, and how deploying an 8-agent AI back office creates durable EBITDA expansion and multiple arbitrage in physically anchored small businesses.</description>
