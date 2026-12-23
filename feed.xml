@@ -20,7 +20,27 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 22 Dec 2026 13:18:05 -0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:10:06 -0900</lastBuildDate>
+    <item>
+      <title>Episode 9: SureFoot Home Safety — Shark Tank Pitch #1</title>
+      <description>Executive 20-minute briefing on Project 05 Shark Tank Pitch #1: SureFoot Home Safety, an AI-operated aging-in-place and fall-prevention home-modification service for Anchorage and the Mat-Su Valley. Covers the local market thesis, unit economics, and the Alaska contractor licensing, Workers Comp, privacy, and operational blockers that killed it in Stage 4.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/009-episode-9-surefoot-home-safety-shark-tank-pitch-1.mp3" length="7386048" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-009-episode-9-surefoot-home-safety-shark-tank-pitch-1</guid>
+      <pubDate>Tue, 22 Dec 2026 16:10:06 -0900</pubDate>
+      <itunes:duration>20:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode 8: RidgeLift Q4 — Rev 2 Engineering Briefing</title>
+      <description>Rev 2 baseline engineering briefing (Dec 20, 2026) for the RidgeLift Q4 electric paraglider climb-assist powerpack, covering propulsion architecture, battery and ESC selection, structural DFM trade-offs, and thrust-to-weight sizing. Published directly from the verified Rev 2 engineering audio brief as a technical reference baseline.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/008-episode-8-ridgelift-q4-rev-2-engineering-briefing.mp3" length="15585901" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-008-episode-8-ridgelift-q4-rev-2-engineering-briefing</guid>
+      <pubDate>Tue, 22 Dec 2026 16:09:36 -0900</pubDate>
+      <itunes:duration>32:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 7: Turning $10K into $100K — AI-Native Businesses</title>
       <description>Why thin AI-wrapper SaaS dies in a 65% ninety-day churn graveyard, and how a one-person Service-as-Software LLC can turn $10,000 into $100,000 net profit in 12 months inside overlooked back offices. Ranks 8 unsexy real-economy niches—led by Industrial &amp; MRO Distributor RFQ-to-Quote Ops—complete with a dollar-for-dollar $10K budget, 90-day playbook, and second-pass stress tests.</description>
