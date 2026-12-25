@@ -20,7 +20,17 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 24 Dec 2026 16:34:40 -0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:58:51 -0900</lastBuildDate>
+    <item>
+      <title>Episode 19: Garage Cabinets v2 — Uniform 5-Column Drawers &amp; Standard Nailer-Strip Playbook</title>
+      <description>Finalized v2 garage cabinet build walkthrough for Tim's Left Bay: all 3 red-team review passes, why French cleats were dropped for standard 3/4-inch interior nailer strips + temporary 2x4 ledger, standardizing all 5 lower bases (31-3/4 x 31-3/4 in) and 15 identical drawers with 1/2-inch sag-proof bottoms, updated screw-cart deltas, verified track-saw sheet nesting, and the exact 7-step solo order of operations.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/020-episode-19-garage-cabinets-v2.mp3" length="20461443" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-020-episode-19-garage-cabinets-v2</guid>
+      <pubDate>Thu, 24 Dec 2026 19:58:51 -0900</pubDate>
+      <itunes:duration>14:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 18: The Top 3 Roadmap — 30 Days, 12 Months, and Every Way They Can Break</title>
       <description>Concrete 30-day pre-baby validation sprint (&lt;00 spend, zero production code before Day-30 kill-switch) and quarter-by-quarter 2027 execution roadmap for RecoupNNN (#1), with hot-bench activation playbooks for BerthLedger (#2) and the FL/TX Condo &amp; HOA Compliance Portal (#3). Maps every verified statutory hook, competitor price, and fatal failure point across all three finalists.</description>
