@@ -20,7 +20,27 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 24 Dec 2026 01:53:48 -0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:34:40 -0900</lastBuildDate>
+    <item>
+      <title>Episode 18: The Top 3 Roadmap — 30 Days, 12 Months, and Every Way They Can Break</title>
+      <description>Concrete 30-day pre-baby validation sprint (&lt;00 spend, zero production code before Day-30 kill-switch) and quarter-by-quarter 2027 execution roadmap for RecoupNNN (#1), with hot-bench activation playbooks for BerthLedger (#2) and the FL/TX Condo &amp; HOA Compliance Portal (#3). Maps every verified statutory hook, competitor price, and fatal failure point across all three finalists.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/019-episode-18-top-3-roadmap-failure-points.mp3" length="31780823" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-019-episode-18-top-3-roadmap-failure-points</guid>
+      <pubDate>Thu, 24 Dec 2026 16:34:40 -0900</pubDate>
+      <itunes:duration>33:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode 17: 100 AI-Run Solo Businesses — What Actually Survives When the Moat Diffuses</title>
+      <description>A statistical autopsy of all 100 Project 05 businesses (60 dead, 38 benched, 1 backup, 1 Conditional Go at -- spent) and the six recurring traps that kill AI-run solo ventures. Stress-tests AI moat diffusion through Helmer's 7 Powers, Christensen's Law of Conservation of Attractive Profits, and 2025-2026 Vertical SaaS retention data to separate dying 90-day code moats from durable system-of-record workflow moats.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/018-episode-17-100-ai-businesses-moat-diffusion.mp3" length="31589398" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-018-episode-17-100-ai-businesses-moat-diffusion</guid>
+      <pubDate>Thu, 24 Dec 2026 16:34:38 -0900</pubDate>
+      <itunes:duration>32:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 16: The Anti-Domestication Operating Manual</title>
       <description>A black-and-white doctrine for wielding AI aggressively as leverage without surrendering judgment, craft, moral agency, or original conviction. Covers Descartes &amp; Kant's broken Enlightenment ego vs. the Christian Imago Dei (Genesis 1:26-27, kenosis), Jacques Ellul's La Technique, René Girard's mimetic crowd &amp; contemplative quietness, Lisanne Bainbridge's Ironies of Automation, FAA SAFO 13002 / AF447 / Asiana 214, and 2025 empirical deskilling studies (Lancet colonoscopy trial, Microsoft/CMU CHI 2025, MIT Media Lab EEG, Gerlich Societies)—culminating in 4 binary audit gates, 5 Keep-Human red lines, 5 Automate-Ruthlessly zones, and 7 domestication tripwires. Interactive Page: https://cursor.com/canvas/store-2621d450-a8f5-4c56-ba22-7387fbffafdf/387103f4-3cfe-480f-bfa2-0d20a7f90984</description>
