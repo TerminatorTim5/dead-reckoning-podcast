@@ -20,7 +20,17 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 24 Dec 2026 19:58:51 -0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:33:53 -0900</lastBuildDate>
+    <item>
+      <title>Episode 20: RecoupNNN — The Boring Machine That Beat 99 AI Startups</title>
+      <description>The deep-dive field dispatch on RecoupNNN, the #1 winner of Project 05's 100-business AI gauntlet (61.62/100). Covers how commercial Triple-Net (NNN) CAM reconciliation actually works, why 40% of reconciliations contain material errors (B-python3 /workspace/podcast/dead-reckoning/add_episode.py     /workspace/podcast/ep20-recoupnnn/ep20-recoupnnn.mp3     "Episode 20: RecoupNNN — The Boring Machine That Beat 99 AI Startups"     "The deep-dive field dispatch on RecoupNNN, the #1 winner of Project 05's 100-business AI gauntlet (61.62/100). Covers how commercial Triple-Net (NNN) CAM reconciliation actually works, why 40% of reconciliations contain material errors ($5B-$15B in annual CRE leakage), the real 2026 competitive landscape (CapVeri, STRATAFOLIO, DoorLoop One, CAMTrueUp, and 33% contingency audit firms), exact Stage 4 red-team unit economics ($41.5k Y1 ARR -&gt; $72.2k Y2 pre-tax profit, -$5,620 worst-case GAAP trough), the five ways RecoupNNN could die, and the 30-day validation and 12-month roadmap."     --slug episode-20-recoupnnn-winning-ai-business5B in annual CRE leakage), the real 2026 competitive landscape (CapVeri, STRATAFOLIO, DoorLoop One, CAMTrueUp, and 33% contingency audit firms), exact Stage 4 red-team unit economics (1.5k Y1 ARR -&gt; 2.2k Y2 pre-tax profit, -,620 worst-case GAAP trough), the five ways RecoupNNN could die, and the 30-day validation and 12-month roadmap.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/021-episode-20-recoupnnn-winning-ai-business.mp3" length="27347948" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-021-episode-20-recoupnnn-winning-ai-business</guid>
+      <pubDate>Sun, 27 Dec 2026 12:33:53 -0900</pubDate>
+      <itunes:duration>28:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 19: Garage Cabinets v2.1 — Uniform 5-Column Drawers &amp; Standard Nailer-Strip Playbook (Ergonomic Refresh)</title>
       <description>Refreshed v2.1 walkthrough of Tim's Left Bay garage cabinets. Keeps all 5 identical 31-3/4 x 31-3/4 in drawer bases and all 15 identical 28 in deep drawers. Workbench uppers become 15-3/4 in deep (matching the Back-Right uppers) and rise to Z=60-84 in for 24 in of headspace, with one shelf at Z=72 in; the Right-Wall backsplash grows to 24 in. Both tall flankers go to 3 interior shelves at Z=24/44/64 in. Covers the re-audit (290 solids, zero collisions), sheet savings (BCX 13 to 12), the updated ~$1,920 estimate, screw check, and the 7-step order of operations.</description>
