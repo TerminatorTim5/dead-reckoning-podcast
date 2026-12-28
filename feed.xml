@@ -20,7 +20,17 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 08:09:49 -0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:19:17 -0900</lastBuildDate>
+    <item>
+      <title>Engineer's Masterclass 2/10: Problem Finding</title>
+      <description>Part 2 of the 10-part masterclass. Why most hardware failures are failures of problem choice: James Dyson's emptied vacuum bag and the lumber-yard cyclone, Iridium's 1999 bankruptcy and its admission that it targeted business travelers whose mobile phones already met their needs, Christensen's jobs to be done, von Hippel's lead users, and NASA's concept of operations and measures of effectiveness. Applies a ten-step problem-finding method to RidgeLift's three use cases and the garage shop.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/029-engineers-masterclass-2-10-problem-finding.mp3" length="26078606" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-029-engineers-masterclass-2-10-problem-finding</guid>
+      <pubDate>Mon, 28 Dec 2026 08:19:17 -0900</pubDate>
+      <itunes:duration>27:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Engineer's Masterclass 1/10: First-Principles Physics Intuition</title>
       <description>Part 1 of a 10-part masterclass on taking hardware from napkin to shipped product. Separates physical laws from inherited assumptions through four documented cases: the Wright brothers' 1901 wind tunnel and the borrowed Smeaton coefficient, the Tacoma Narrows Bridge collapse and torsional flutter, Apollo 13's 28-volt thermostats on 65-volt ground power, and Feynman's Challenger appendix. Then runs back-of-envelope momentum-theory and energy checks on Tim's RidgeLift propeller, showing the Dec 23 dossier's thrust and power figures are physically consistent.</description>
