@@ -20,7 +20,17 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 08:19:17 -0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:25:55 -0900</lastBuildDate>
+    <item>
+      <title>Engineer's Masterclass 3/10: Systems Architecture &amp; Trade Studies</title>
+      <description>Part 3 of the 10-part masterclass. How to choose among system architectures without fooling yourself: NASA's 1962 lunar orbit rendezvous decision for Apollo, the Joint Strike Fighter duel between Boeing's direct lift and Lockheed Martin's shaft-driven lift fan, NASA's decision analysis process, and Pugh's controlled convergence. Applies trade-study discipline to RidgeLift's combustion, twin-prop, and single-prop battery tracks and its belt-drive versus direct-drive choice.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/030-engineers-masterclass-3-10-systems-architecture-trade-studie.mp3" length="29551011" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-030-engineers-masterclass-3-10-systems-architecture-trade-studie</guid>
+      <pubDate>Mon, 28 Dec 2026 08:25:55 -0900</pubDate>
+      <itunes:duration>30:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Engineer's Masterclass 2/10: Problem Finding</title>
       <description>Part 2 of the 10-part masterclass. Why most hardware failures are failures of problem choice: James Dyson's emptied vacuum bag and the lumber-yard cyclone, Iridium's 1999 bankruptcy and its admission that it targeted business travelers whose mobile phones already met their needs, Christensen's jobs to be done, von Hippel's lead users, and NASA's concept of operations and measures of effectiveness. Applies a ten-step problem-finding method to RidgeLift's three use cases and the garage shop.</description>
