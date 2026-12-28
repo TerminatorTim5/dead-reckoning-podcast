@@ -20,7 +20,37 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 27 Dec 2026 12:33:53 -0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:21:42 -0900</lastBuildDate>
+    <item>
+      <title>Episode 23: RidgeLift Foundations — Small-Batch Manufacturing, BOM Economics &amp; OEM Sourcing</title>
+      <description>How RidgeLift gets from one prototype to units 10 through 100 without falling into the hardware valley of death: low-volume processes before hard tooling, single-source and lead-time traps, and the $2,925.94 sourced prototype BOM. Also covers gross-margin math, warranty and hazmat freight costs, and cash discipline.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/024-episode-23-ridgelift-small-batch-mfg-bom-sourcing.mp3" length="18832865" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-024-episode-23-ridgelift-small-batch-mfg-bom-sourcing</guid>
+      <pubDate>Mon, 28 Dec 2026 06:21:42 -0900</pubDate>
+      <itunes:duration>19:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode 22: RidgeLift Foundations — FAA Part 103, Aviation Product Liability &amp; Kit-vs-Turnkey</title>
+      <description>What 14 CFR Part 103 actually requires, including the FAA's ruling that propulsion batteries count toward the 254-pound empty weight, and why no FAA certification does not mean no lawsuit. Covers strict product liability, the limits of waivers under Alaska law, why GARA likely does not shield ultralight builders, and kit-versus-turnkey risk.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/023-episode-22-ridgelift-part103-liability-kit-vs-rtf.mp3" length="19082805" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-023-episode-22-ridgelift-part103-liability-kit-vs-rtf</guid>
+      <pubDate>Mon, 28 Dec 2026 06:21:42 -0900</pubDate>
+      <itunes:duration>19:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode 21: RidgeLift Foundations — High-Voltage Lithium Pack Engineering &amp; Cold-Weather Safety</title>
+      <description>Why RidgeLift's 18S6P Molicel P50B pack beats pouches on power and cold robustness, and why a charge-only BMS, a zero-degree charge lockout, and hand warmers are deliberate safety choices. Also covers thermal runaway, UN38.3 testing, and why shipping a Class 9 lithium pack to Alaska takes weeks by ground and sea.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/022-episode-21-ridgelift-hv-lithium-cold-weather.mp3" length="18759305" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-022-episode-21-ridgelift-hv-lithium-cold-weather</guid>
+      <pubDate>Mon, 28 Dec 2026 06:21:42 -0900</pubDate>
+      <itunes:duration>19:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 20: RecoupNNN — The Boring Machine That Beat 99 AI Startups</title>
       <description>The deep-dive field dispatch on RecoupNNN, the #1 winner of Project 05's 100-business AI gauntlet (61.62/100). Covers how commercial Triple-Net (NNN) CAM reconciliation actually works, why 40% of reconciliations contain material errors ($5B-$15B in annual CRE leakage), the real 2026 competitive landscape (CapVeri, STRATAFOLIO, DoorLoop One, CAMTrueUp, and 33% contingency audit firms), exact Stage 4 red-team unit economics ($41.5k Y1 ARR -&gt; $72.2k Y2 pre-tax profit, -$5,620 worst-case GAAP trough), the five ways RecoupNNN could die, and the 30-day validation and 12-month roadmap.</description>
