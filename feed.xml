@@ -20,7 +20,17 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 08:25:55 -0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:32:28 -0900</lastBuildDate>
+    <item>
+      <title>Engineer's Masterclass 4/10: Mechanical/Hardware Design</title>
+      <description>Part 4 of the 10-part masterclass. Mechanical design as carrying loads safely through real materials and joints. The National Bureau of Standards investigation of the 1981 Hyatt Regency walkway collapse, where a construction change in the hanger rods essentially doubled the load on the fourth-floor connections; the de Havilland Comet fatigue failures and the water-tank test that failed after 3,060 cycles at a window corner; and NASA-STD-5020B on bolt preload, including why torque control is the least accurate method. Applies load-path thinking to RidgeLift's hoop, propeller hub, belt drive, and J-bar torque offset, and to garage cabinets hung on French cleats.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/031-engineers-masterclass-4-10-mechanical-hardware-design.mp3" length="27473754" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-031-engineers-masterclass-4-10-mechanical-hardware-design</guid>
+      <pubDate>Mon, 28 Dec 2026 08:32:28 -0900</pubDate>
+      <itunes:duration>28:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Engineer's Masterclass 3/10: Systems Architecture &amp; Trade Studies</title>
       <description>Part 3 of the 10-part masterclass. How to choose among system architectures without fooling yourself: NASA's 1962 lunar orbit rendezvous decision for Apollo, the Joint Strike Fighter duel between Boeing's direct lift and Lockheed Martin's shaft-driven lift fan, NASA's decision analysis process, and Pugh's controlled convergence. Applies trade-study discipline to RidgeLift's combustion, twin-prop, and single-prop battery tracks and its belt-drive versus direct-drive choice.</description>
