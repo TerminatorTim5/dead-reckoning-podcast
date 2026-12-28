@@ -20,7 +20,37 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 06:21:42 -0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:23:45 -0900</lastBuildDate>
+    <item>
+      <title>Episode 26: RecoupNNN Foundations — Vertical SaaS Unit Economics, ACH Billing &amp; Audit-Trail Moats</title>
+      <description>Why monthly billing is a poison pill for seasonal reconciliation software and how annual upfront ACH billing, at 0.8% capped at $5, changes the cash curve. Covers clickwrap certification, liability caps, insurance, and entity hygiene, and how year-one lease data becomes a multi-year audit-trail moat.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/027-episode-26-recoupnnn-vertical-saas-economics-moats.mp3" length="19123347" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-027-episode-26-recoupnnn-vertical-saas-economics-moats</guid>
+      <pubDate>Mon, 28 Dec 2026 06:23:45 -0900</pubDate>
+      <itunes:duration>19:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode 25: RecoupNNN Foundations — Inside the Small CRE Landlord &amp; Boutique Property Manager Buyer</title>
+      <description>How owners and boutique managers of roughly 10,000 to 250,000 square feet run Q1 true-ups today, and why January to April is panic season while Q4 is budget season. Covers self-serve ways to close $1,188 to $3,588 a year subscriptions without a sales team, and how to compete with the $49/$79 one-time CAMTrueUp tool.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/026-episode-25-recoupnnn-small-cre-landlord-buyer.mp3" length="18964523" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-026-episode-25-recoupnnn-small-cre-landlord-buyer</guid>
+      <pubDate>Mon, 28 Dec 2026 06:23:45 -0900</pubDate>
+      <itunes:duration>19:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode 24: RecoupNNN Foundations — Commercial NNN Leases &amp; CAM Reconciliation Mechanics</title>
+      <description>How triple-net, modified gross, and base-year leases split operating costs, and the clauses that break spreadsheets: denominators and anchor carve-outs, gross-ups, cumulative caps, admin fees, and capital amortization. Uses RecoupNNN's penny-balanced Oakridge Commerce Plaza proof to show why deterministic, traceable tie-outs prevent tenant audit disputes.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/025-episode-24-recoupnnn-cam-reconciliation-mechanics.mp3" length="19548830" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-025-episode-24-recoupnnn-cam-reconciliation-mechanics</guid>
+      <pubDate>Mon, 28 Dec 2026 06:23:45 -0900</pubDate>
+      <itunes:duration>20:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Episode 23: RidgeLift Foundations — Small-Batch Manufacturing, BOM Economics &amp; OEM Sourcing</title>
       <description>How RidgeLift gets from one prototype to units 10 through 100 without falling into the hardware valley of death: low-volume processes before hard tooling, single-source and lead-time traps, and the $2,925.94 sourced prototype BOM. Also covers gross-margin math, warranty and hazmat freight costs, and cash discipline.</description>
