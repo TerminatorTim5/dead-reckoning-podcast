@@ -20,7 +20,17 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 08:38:38 -0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:44:38 -0900</lastBuildDate>
+    <item>
+      <title>Engineer's Masterclass 6/10: Industrial Design &amp; Human Factors</title>
+      <description>Part 6 of the 10-part masterclass. Why usability is a safety property. The NRC's account of Three Mile Island Unit 2, where control room instruments indicated a stuck-open relief valve was closed and no instrument showed how much water covered the core. Don Norman on affordances, perceived affordances, constraints, and signifiers. Human factors principles for gloves, cold, feedback, and error prevention, applied to RidgeLift's throttle, kill lanyard, assembly, and packing, to the garage shop, and to baby preparation. Includes a pilot's-eye walkthrough of a RidgeLift launch.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/033-engineers-masterclass-6-10-industrial-design-human-factors.mp3" length="28405803" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-033-engineers-masterclass-6-10-industrial-design-human-factors</guid>
+      <pubDate>Mon, 28 Dec 2026 08:44:38 -0900</pubDate>
+      <itunes:duration>29:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Engineer's Masterclass 5/10: Electronics &amp; AI Controls</title>
       <description>Part 5 of the 10-part masterclass. How electronics and controls fail differently from mechanics. The Ariane 5 Flight 501 inquiry: reused alignment software, an unprotected numeric conversion, and diagnostic data interpreted as flight data. Mars Climate Orbiter and the pounds-force versus newtons mix-up. The NTSB's safety recommendation report on the 737 MAX MCAS accidents, sensor inputs, and assumptions about pilot response. Principles for interfaces, sensor validation, safe states, hardware kill authority, and fault testing, applied to RidgeLift's controller, throttle, lanyard kill, and battery protection choices, and to Wi-Fi sauna controls. Keeps AI out of the safety path.</description>
