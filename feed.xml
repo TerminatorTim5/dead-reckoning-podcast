@@ -20,7 +20,27 @@
     <itunes:category text="Society &amp; Culture" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 08:44:38 -0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:38:09 -0900</lastBuildDate>
+    <item>
+      <title>Episode 28: WCMod Auditor — The Experience Mod, the Errors Inside It &amp; the 30-Day Launch</title>
+      <description>A 30-minute case study of WCMod Auditor, the NCCI workers' compensation experience modification review tool launched December 28, 2026. Walks through how the mod is built from payroll, expected losses, the split point, the 70% medical-only reduction, weighting and ballast, where worksheet and loss-run errors creep in, why the mod matters for premiums and contractor bids, the independent agency buyer, competitors such as ModMaster and Mod Advisor, licensing and privacy risks, and a preview of the 30-day launch plan for December 29, 2026 to January 27, 2027.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/035-episode-28-wcmod-auditor-experience-mod-30-day-launch.mp3" length="27533104" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-035-episode-28-wcmod-auditor-experience-mod-30-day-launch</guid>
+      <pubDate>Mon, 28 Dec 2026 20:38:09 -0900</pubDate>
+      <itunes:duration>28:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Episode 27: EquipRent Recon — Ghost Off-Rent Days, Damage Waivers &amp; the 30-Day Launch</title>
+      <description>A 30-minute case study of EquipRent Recon, the heavy-equipment rental invoice auditor launched December 28, 2026. Covers the $84.6 billion U.S. equipment and tool rental market (ARA, November 2026), seven rental-invoice overcharge patterns including off-rent lag, 15% rental protection plans, rate-tier roll failures and environmental fees, how the deterministic audit and branch-ready dispute packet work, annual ACH pricing of $1,788 to $3,588, competitors, risks, and a preview of the 30-day launch plan for December 29, 2026 to January 27, 2027.</description>
+      <enclosure url="https://terminatortim5.github.io/dead-reckoning-podcast/episodes/034-episode-27-equiprent-recon-ghost-off-rent-days-30-day-launch.mp3" length="27463305" type="audio/mpeg" />
+      <guid isPermaLink="false">dead-reckoning-034-episode-27-equiprent-recon-ghost-off-rent-days-30-day-launch</guid>
+      <pubDate>Mon, 28 Dec 2026 20:38:09 -0900</pubDate>
+      <itunes:duration>28:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Engineer's Masterclass 6/10: Industrial Design &amp; Human Factors</title>
       <description>Part 6 of the 10-part masterclass. Why usability is a safety property. The NRC's account of Three Mile Island Unit 2, where control room instruments indicated a stuck-open relief valve was closed and no instrument showed how much water covered the core. Don Norman on affordances, perceived affordances, constraints, and signifiers. Human factors principles for gloves, cold, feedback, and error prevention, applied to RidgeLift's throttle, kill lanyard, assembly, and packing, to the garage shop, and to baby preparation. Includes a pilot's-eye walkthrough of a RidgeLift launch.</description>
